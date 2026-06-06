@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Jun 06, 2026 at 02:05 PM
+-- Generation Time: Jun 06, 2026 at 02:52 PM
 -- Server version: 10.4.32-MariaDB
--- PHP Version: 8.0.30
+-- PHP Version: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -597,7 +597,7 @@ CREATE TABLE `wp_users` (
 --
 
 INSERT INTO `wp_users` (`ID`, `user_login`, `user_pass`, `user_nicename`, `user_email`, `user_url`, `user_registered`, `user_activation_key`, `user_status`, `display_name`) VALUES
-(1, 'ka', '$wp$2y$10$eW8s.qNfJK.e2sGMEPGW/eLksaspE8tGz3w0XV4Ch/H5jfBLItoLS', 'ka', 'kavinraghul888@gmail.com', 'http://localhost/kavin', '2026-05-08 16:24:22', '', 0, 'ka');
+(1, 'ka', '0fffdfd9e0da916ac543ced46028d56f', 'ka', 'kavinraghul888@gmail.com', 'http://localhost/kavin', '2026-05-08 16:24:22', '', 0, 'ka');
 
 --
 -- Indexes for dumped tables
