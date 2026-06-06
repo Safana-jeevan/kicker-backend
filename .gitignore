@@ -1,0 +1,34 @@
+# Core configuration
+wp-config.php
+wp-config-local.php
+
+# Large media directories
+wp-content/uploads/
+
+# Caches and backups
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+
+# Local logs
+*.log
+debug.log
+wp-content/debug.log
+
+# Dependency folders
+node_modules/
+vendor/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
